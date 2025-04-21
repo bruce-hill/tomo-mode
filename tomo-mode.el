@@ -2,7 +2,7 @@
 
 (defvar tomo-keywords
   '("if" "else" "for" "in" "while" "return" "skip" "stop" "break" "continue" "repeat"
-    "struct" "enum" "lang" "when" "is" "func"))
+    "struct" "enum" "lang" "when" "is" "func" "pass" "assert"))
 
 (defvar tomo-types
   '("Int" "Int64" "Int32" "Int16" "Int8" "Byte" "Num" "Num32" "Bool" "Text" "Void" "Abort"))
